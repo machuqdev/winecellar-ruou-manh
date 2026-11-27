@@ -4,7 +4,7 @@ try {
   // .env optional; uses environment variables or local JSON fallback
 }
 
-import { app } from '../backend/app';
+import { app } from '../backend/app.js';
 
 const PORT = Number(process.env.API_PORT || 3001);
 

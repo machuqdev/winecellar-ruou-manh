@@ -1,4 +1,4 @@
-import './env';
+import './env.js';
 import express, { type Request, type Response } from 'express';
 import cors from 'cors';
 import {
@@ -11,7 +11,7 @@ import {
   verifyJwtToken,
   verifyPassword,
   type AuthenticatedRequest,
-} from './auth';
+} from './auth.js';
 import {
   createLead,
   createOrder,
@@ -27,7 +27,7 @@ import {
   updateLeadStatus,
   updateOrderStatus,
   updateProduct,
-} from './db';
+} from './db.js';
 
 export const app = express();
 
